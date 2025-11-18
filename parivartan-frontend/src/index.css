@@ -1,0 +1,150 @@
+:root {
+  --primary-green: #28a745;
+  --secondary-green: #34ce57;
+  --light-green: #d4edda;
+  --primary-blue: #007bff;
+  --secondary-blue: #0056b3;
+  --light-blue: #cce7ff;
+  --white: #ffffff;
+  --light-gray: #f8f9fa;
+  --dark-gray: #495057;
+  --border-color: #e9ecef;
+  
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--dark-gray);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, var(--light-green) 0%, var(--light-blue) 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  text-align: center;
+  color: var(--primary-green);
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin: 0 auto;
+}
+
+h2 {
+  text-align: center;
+  color: var(--primary-blue);
+  margin: 0 auto;
+}
+
+h3 {
+  color: var(--dark-gray);
+  text-align: center;
+}
+
+button {
+  border-radius: 12px;
+  border: 2px solid transparent;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: inline-block;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 3px solid var(--light-blue);
+}
+
+input, select, label {
+  text-align: center;
+}
+
+select, input[type="file"] {
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+  text-align: center;
+}
+
+select:focus, input[type="file"]:focus {
+  border-color: var(--primary-blue);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+form {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, var(--light-green) 0%, var(--light-blue) 100%);
+}
+
+/* Centering utilities */
+.center-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.center-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
